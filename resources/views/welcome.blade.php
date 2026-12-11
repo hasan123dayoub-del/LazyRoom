@@ -5,6 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>LazyRoom API</title>
     <meta name="description" content="LazyRoom: the Laravel backend of a multi-vendor ordering app with wallet payments. Try it live with demo accounts.">
+    <!-- Link previews (LinkedIn, Slack, X): the image is public/og-image.jpg -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="LazyRoom API">
+    <meta property="og:description" content="LazyRoom: the Laravel backend of a multi-vendor ordering app with wallet payments. Try it live with demo accounts.">
+    <meta property="og:url" content="https://lazyroom-hasan.vercel.app/">
+    <meta property="og:image" content="https://lazyroom-hasan.vercel.app/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
     <style>
         :root { --bg: #fafafa; --surface: #fff; --border: #e4e4e7; --text: #52525b; --text-h: #09090b; --accent: #0e7490; --accent-bg: rgba(14, 116, 144, .08); }
         @media (prefers-color-scheme: dark) {
